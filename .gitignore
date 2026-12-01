@@ -1,0 +1,6 @@
+.venv/
+.env
+.streamlit/secrets.toml
+*.keras
+__pycache__/
+artifacts/
